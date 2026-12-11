@@ -17,10 +17,19 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 
 ## 📁 โครงสร้างโปรเจกต์
 
-- [📂 Multithreading](./Multithreading) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 1<img width="791" height="250" alt="image" src="https://github.com/user-attachments/assets/3b4c5af0-85f6-405c-a493-12f327e27792" />
-
-- [📂 Asynchronous](./Asynchronous) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 2 <img width="498" height="182" alt="image" src="https://github.com/user-attachments/assets/1d8899cd-82f9-42fa-bbd8-ebb8e30d180b" />
-
+```text
+my-network-concurrency-lab/
+├── Multithreading/             # โฟลเดอร์สำหรับแบบฝึกหัดที่ 1
+│   ├── Multithreading.py
+│   └── images/                 # โฟลเดอร์เก็บภาพผลลัพธ์ของแบบฝึกหัดที่ 1
+│       └── result_mt.png
+├── Asynchronous/               # โฟลเดอร์สำหรับแบบฝึกหัดที่ 2
+│   ├── Asynchronous.py
+│   └── images/                 # โฟลเดอร์เก็บภาพผลลัพธ์ของแบบฝึกหัดที่ 2
+│       └── result_async.png
+├── .gitignore                  # เพื่อไม่ให้อัปโหลดโฟลเดอร์ venv/ และไฟล์ขยะขึ้น GitHub
+└── README.md                   # ไฟล์หน้าแรกสำหรับอธิบายโปรเจกต์
+```
 
 ---
 
