@@ -1,8 +1,8 @@
 ﻿# แบบฝึกหัด: การประมวลผลพร้อมกันในโปรแกรมเครือข่าย (Concurrent Network Programming)
 
-รายวิชา: [ใส่ชื่อรายวิชา เช่น การโปรแกรมเครือข่ายคอมพิวเตอร์]  
-เสนอ: [ใส่ชื่ออาจารย์ผู้สอน]  
-จัดทำโดย: [ชื่อ-นามสกุล ของคุณ] รหัสนักศึกษา [รหัสของคุณ]
+รายวิชา: network programming
+เสนอ: a ajan siwakun  
+จัดทำโดย: ธนดล จิตหาญ 6814951009
 
 ---
 
@@ -17,8 +17,10 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 
 ## 📁 โครงสร้างโปรเจกต์
 
-- [📂 Multithreading](./Multithreading) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 1
-- [📂 Asynchronous](./Asynchronous) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 2
+- [📂 Multithreading](./Multithreading) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 1<img width="791" height="250" alt="image" src="https://github.com/user-attachments/assets/3b4c5af0-85f6-405c-a493-12f327e27792" />
+
+- [📂 Asynchronous](./Asynchronous) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 2 <img width="498" height="182" alt="image" src="https://github.com/user-attachments/assets/1d8899cd-82f9-42fa-bbd8-ebb8e30d180b" />
+
 
 ---
 
@@ -54,7 +56,7 @@ python Asynchronous/Asynchronous.py
 
 เป็นการใช้ไลบรารี `threading` ในการเริ่มดาวน์โหลดหน้าเว็บต่างๆ พร้อมกันในเวลาเดียว โดยไม่ต้องรอให้อีกงานเสร็จสิ้นก่อน
 
-**ภาพผลลัพธ์การรัน:** ![ผลลัพธ์ Multithreading](https://colab.research.google.com/drive/Multithreading/images/result_mt.png)
+**ภาพผลลัพธ์การรัน:** ![<img width="791" height="250" alt="image" src="https://github.com/user-attachments/assets/3b4c5af0-85f6-405c-a493-12f327e27792" />
 
 *คำอธิบายภาพ: จากภาพด้านบน จะสังเกตเห็นว่าการพิมพ์ข้อความ `Starting download` สำหรับทุก URL เกิดขึ้นไล่เลี่ยกันทันที ซึ่งแสดงให้เห็นว่า Threads ได้ทำหน้าที่ทำงานขนานกันไปพร้อมๆ กัน*
 
@@ -64,6 +66,6 @@ python Asynchronous/Asynchronous.py
 
 เป็นการพัฒนาแบบไม่ซิงโครนัส โดยการนำไลบรารี `asyncio` และ `aiohttp` เข้ามาช่วยจัดการงานที่ต้องรอข้อมูลเครือข่ายโดยใช้ทรัพยากรระบบน้อยกว่าการใช้ Thread
 
-**ภาพผลลัพธ์การรัน:** ![ผลลัพธ์ Asynchronous](https://colab.research.google.com/drive/Asynchronous/images/result_async.png)
+**ภาพผลลัพธ์การรัน:** <img width="498" height="182" alt="image" src="https://github.com/user-attachments/assets/1d8899cd-82f9-42fa-bbd8-ebb8e30d180b" />
 
 *คำอธิบายภาพ: โปรแกรมสามารถรันงานพร้อมกันได้โดยทำงานภายใต้ Event Loop ตัวเดียว ช่วยลดภาระการจัดสรรหน่วยความจำและ CPU ประสิทธิภาพสูงกว่าในการทำงานระดับที่ปริมาณ connection สูง*
